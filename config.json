@@ -20,6 +20,8 @@
     "excel automation",
     "excel macro",
     "excel script",
+    "dashboard",
+    "csv",
     "webhook",
     "playwright",
     "selenium",
@@ -82,31 +84,45 @@
   ],
   "sources": [
     {
-      "id": "fl_bots",
-      "name": "Freelancer (Telegram/Discord Bot)",
+      "id": "fl_telegram_bot",
+      "name": "Freelancer (Telegram Bot)",
       "type": "freelancer",
-      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=telegram%20bot%20discord%20bot&compact=true&limit=15&sort_field=time_submitted",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=telegram%20bot&compact=true&full_description=true&limit=20&sort_field=time_submitted",
       "enabled": true
     },
     {
-      "id": "fl_scrape",
-      "name": "Freelancer (Scraping & Python)",
+      "id": "fl_discord_bot",
+      "name": "Freelancer (Discord Bot)",
       "type": "freelancer",
-      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=web%20scraping%20python%20script&compact=true&limit=15&sort_field=time_submitted",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=discord%20bot&compact=true&full_description=true&limit=20&sort_field=time_submitted",
       "enabled": true
     },
     {
-      "id": "fl_ext_excel",
-      "name": "Freelancer (Eklenti & Excel/Sheets)",
+      "id": "fl_scraper",
+      "name": "Freelancer (Web Scraper)",
       "type": "freelancer",
-      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=chrome%20extension%20google%20sheets%20excel&compact=true&limit=15&sort_field=time_submitted",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=web%20scraper&compact=true&full_description=true&limit=20&sort_field=time_submitted",
       "enabled": true
     },
     {
-      "id": "fl_landing",
-      "name": "Freelancer (Hızlı Landing Page)",
+      "id": "fl_dashboard",
+      "name": "Freelancer (CSV/Excel Dashboard)",
       "type": "freelancer",
-      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=landing%20page%20html%20css&compact=true&limit=12&sort_field=time_submitted",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=csv%20dashboard&compact=true&full_description=true&limit=20&sort_field=time_submitted",
+      "enabled": true
+    },
+    {
+      "id": "fl_extension",
+      "name": "Freelancer (Chrome Extension)",
+      "type": "freelancer",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=chrome%20extension&compact=true&full_description=true&limit=20&sort_field=time_submitted",
+      "enabled": true
+    },
+    {
+      "id": "fl_python",
+      "name": "Freelancer (Python Script)",
+      "type": "freelancer",
+      "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=python%20script&compact=true&full_description=true&limit=20&sort_field=time_submitted",
       "enabled": true
     },
     {
